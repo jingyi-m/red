@@ -3,13 +3,8 @@ services:
     name: jiwei
     runtime: node
     plan: free
-    region: singapore
     buildCommand: npm ci && npm run build
     startCommand: node dist/index.cjs
-    healthCheckPath: /
-    autoDeploy: true
     envVars:
-      - key: NODE_ENV
-        value: production
       - key: NODE_VERSION
-        value: 20
+        value: "20"
